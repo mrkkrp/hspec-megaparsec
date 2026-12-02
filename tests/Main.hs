@@ -2,9 +2,10 @@ module Main (main) where
 
 import Data.Void
 import Test.Hspec
-import Test.Hspec.Megaparsec
 import Text.Megaparsec
 import Text.Megaparsec.Char
+
+import Test.Hspec.Megaparsec
 
 type Parser = Parsec Void String
 
