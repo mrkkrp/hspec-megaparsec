@@ -31,44 +31,36 @@ flag dev
   default: False
   manual: True
 
-library
-  exposed-modules: Test.Hspec.Megaparsec
+common shared
   default-language: GHC2021
   build-depends:
     base >=4.15 && <5,
-    hspec-expectations >=0.8 && <0.9,
     megaparsec >=9 && <10,
+
+  ghc-options: -Wall
 
   if flag(dev)
     ghc-options:
-      -Wall
       -Werror
       -Wpartial-fields
       -Wunused-packages
       -haddock
       -Winvalid-haddock
-  else
-    ghc-options: -Wall
+
+library
+  import: shared
+  exposed-modules: Test.Hspec.Megaparsec
+  build-depends:
+    hspec-expectations >=0.8 && <0.9
 
 test-suite tests
+  import: shared
   type: exitcode-stdio-1.0
   main-is: Main.hs
   hs-source-dirs: tests
-  default-language: GHC2021
   build-depends:
-    base >=4.15 && <5,
     hspec >=2 && <3,
     hspec-megaparsec,
-    megaparsec >=9 && <10,
 
   if flag(dev)
-    ghc-options:
-      -Wall
-      -Werror
-      -Wredundant-constraints
-      -Wpartial-fields
-      -Wunused-packages
-      -haddock
-      -Winvalid-haddock
-  else
-    ghc-options: -Wall
+    ghc-options: -Wredundant-constraints
