@@ -1,10 +1,9 @@
 # Hspec Megaparsec
 
-[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](http://opensource.org/licenses/BSD-3-Clause)
+[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](https://opensource.org/licenses/BSD-3-Clause)
 [![Hackage](https://img.shields.io/hackage/v/hspec-megaparsec.svg?style=flat)](https://hackage.haskell.org/package/hspec-megaparsec)
-[![Stackage Nightly](http://stackage.org/package/hspec-megaparsec/badge/nightly)](http://stackage.org/nightly/package/hspec-megaparsec)
-[![Stackage LTS](http://stackage.org/package/hspec-megaparsec/badge/lts)](http://stackage.org/lts/package/hspec-megaparsec)
-[![CI](https://github.com/mrkkrp/hspec-megaparsec/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/hspec-megaparsec/actions/workflows/ci.yaml)
+[![Stackage Nightly](https://www.stackage.org/package/hspec-megaparsec/badge/nightly)](https://www.stackage.org/nightly/package/hspec-megaparsec)
+[![Stackage LTS](https://www.stackage.org/package/hspec-megaparsec/badge/lts)](https://www.stackage.org/lts/package/hspec-megaparsec)
 
 The package is the recommended library for testing
 [`Megaparsec`](https://hackage.haskell.org/package/megaparsec) parsers with
