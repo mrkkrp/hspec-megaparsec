@@ -41,6 +41,7 @@ import Data.List.NonEmpty qualified as NE
 import Test.Hspec.Expectations
 import Text.Megaparsec
 import Text.Megaparsec.Error.Builder
+import Text.Megaparsec.State qualified as State
 
 ----------------------------------------------------------------------------
 -- Basic expectations
@@ -245,26 +246,13 @@ succeedsLeaving ::
 
 -- | Given input for parsing, construct the initial state for the parser.
 initialState :: s -> State s e
-initialState s =
-  State
-    { stateInput = s,
-      stateOffset = 0,
-      statePosState = initialPosState s,
-      stateParseErrors = []
-    }
+initialState = State.initialState ""
 
 -- | Given input for parsing, construct the initial positional state.
 --
 -- @since 2.0.0
 initialPosState :: s -> PosState s
-initialPosState s =
-  PosState
-    { pstateInput = s,
-      pstateOffset = 0,
-      pstateSourcePos = initialPos "",
-      pstateTabWidth = defaultTabWidth,
-      pstateLinePrefix = ""
-    }
+initialPosState = State.initialPosState ""
 
 ----------------------------------------------------------------------------
 -- Helpers
