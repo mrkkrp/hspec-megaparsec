@@ -35,7 +35,7 @@ common shared
   default-language: GHC2021
   build-depends:
     base >=4.15 && <5,
-    megaparsec >=9 && <10,
+    megaparsec >=9.6.1 && <11,
 
   ghc-options: -Wall
 
