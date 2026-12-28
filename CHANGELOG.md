@@ -1,4 +1,4 @@
-## Unreleased
+## Hspec Megaparsec 2.3.0
 
 * Works with Megaparsec 10, dropped support for Megaparsec older than 9.6.1.
   [PR 52](https://github.com/mrkkrp/hspec-megaparsec/pull/52).
